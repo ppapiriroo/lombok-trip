@@ -548,6 +548,8 @@ document.getElementById('chk').addEventListener('change',e=>{saved[e.target.id]=
 }
 
 {const sv=document.querySelector('.hero svg'),mq=matchMedia('(max-width:600px)');const f=()=>sv.setAttribute('viewBox',mq.matches?'540 40 660 380':'0 0 1200 420');f();mq.addEventListener?.('change',f);}
+
+{const W=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentNode.closest('script,style,svg')?2:1});const L=[];while(W.nextNode())L.push(W.currentNode);for(const n of L){const t=n.nodeValue,u=t.replace(/([^\s(])\(/g,'$1\u2060(').replace(/\)([^\s)])/g,')\u2060$1').replace(/Rp /g,'Rp\u00a0').replace(/ ~ /g,'\u00a0~ ').replace(/(\d) (kg|개|명|박|분|시간)/g,'$1\u00a0$2');if(u!==t)n.nodeValue=u}}
 </script>
 </body>
 </html>
