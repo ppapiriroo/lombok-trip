@@ -14,6 +14,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif;overflow-x:clip}
+body{word-break:keep-all;overflow-wrap:break-word}
 h1,h2,h3{font-family:Jua,"Noto Sans KR","Noto Sans CJK KR",sans-serif;font-weight:400;line-height:1.1;margin:0}
 h2{font-size:clamp(28px,4vw,40px);margin-bottom:20px}
 .band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
@@ -34,13 +35,14 @@ h2{font-size:clamp(28px,4vw,40px);margin-bottom:20px}
 .hero svg{display:block;width:100%;height:auto;margin-top:-10px}
 .fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-top:16px;max-width:640px}
 .fam div{background:rgba(255,255,255,.78);color:#0d2d33;border-radius:16px;padding:10px 16px;font-size:15px}
+.fam .nw{white-space:nowrap}
 .fam b{font-family:Jua,sans-serif;font-weight:400;font-size:20px;display:block}
 </style>
 <header class="hero">
   <div class="txt">
     <h1>롬복 · 길리 가족 여행</h1>
     <p class="sub">2027년 1월 1일(금) ~ 1월 5일(화) · 4박 5일</p>
-    <div class="fam"><div><b>윤후네 · Kemang Village</b>윤후 아빠 · 윤후 엄마 · 윤후(아기) · 자나(내니)</div><div><b>준오네 · District 8</b>준오 아빠 · 준오 엄마 · 준오(아기) · 아니(내니)</div></div>
+    <div class="fam"><div><b>윤후네 · Kemang Village</b><span class="nw">윤후 아빠</span> · <span class="nw">윤후 엄마</span> · <span class="nw">윤후(아기)</span> · <span class="nw">자나(내니)</span></div><div><b>준오네 · District 8</b><span class="nw">준오 아빠</span> · <span class="nw">준오 엄마</span> · <span class="nw">준오(아기)</span> · <span class="nw">아니(내니)</span></div></div>
   </div>
   <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="해 질 녘 바다 위의 롬복 섬과 길리 세 섬, 스피드보트, 해변에서 손잡고 서 있는 윤후네와 준오네 가족">
     <defs>
